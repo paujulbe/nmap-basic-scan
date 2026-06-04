@@ -52,7 +52,7 @@ nmap-basic-scan/
 
 ## Screenshot
 
-![Basic Scan](screenshots/basic_scan.png)
+![Basic Scan](screenshots/basic-scan.png)
 
 ## Learning Objectives
 
